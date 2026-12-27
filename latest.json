@@ -2,11 +2,11 @@
  "v": 1,
  "id": "volt-outlaws",
  "name": "Volt Outlaws",
- "version": "5.0",
- "build": 1798362384,
+ "version": "5.1",
+ "build": 1798410018,
  "about": "Electric bikes, a mob debt and a whole town to make trouble in. Ride, rob, work, buy houses and run your own business with friends on Server 1.",
  "file": "game.dat",
- "size": 8676596,
- "sha256": "4f8ffb5ba385934b406e0712c1ba39f91a53fa188aa6cbfcdac31be72f827b46",
- "sig": "aEWJB+Rpb2WMcTaFa2Zv0RIwiAfE+5KOfLLYg+zRy3BuyFXmdAvqFJVLDzjd3G4YZLIJajcQrGUSd82gEA0kAQ=="
+ "size": 8675864,
+ "sha256": "f4da624944cf14df3e0dcc954a84b67ef05fdfce8f39f1624ca5eb1ae646c21e",
+ "sig": "tAJn2CUyJjvuoW7OiHaiYgm1BXfLrP0MthUNdUpb8iIJvgvNZIsI1PdANL9H65mtCLNae+TBb/LjyEGadLhZDA=="
 }
