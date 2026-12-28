@@ -2,11 +2,11 @@
  "v": 1,
  "id": "volt-outlaws",
  "name": "Volt Outlaws",
- "version": "5.3",
- "build": 1798424030,
+ "version": "5.4",
+ "build": 1798424934,
  "about": "E-bikes, robberies and nothing but real players. Rob, raid, fight for bounties and run your own business with friends on Server 1.",
  "file": "game.dat",
- "size": 8833037,
- "sha256": "2510e6038a479478b12f229789b10347e114f375dd535521433a4e0663c68d07",
- "sig": "2DiIW4l7D+epNMkEtWB6B3XtytnVwkSf6ky+JDX5gy2JAbvuda8i7BmwFZnXQbkn+bTS1PizOvu/3dZt49ZlCg=="
+ "size": 8836692,
+ "sha256": "82d8cbf1d3d63b0d2042589fef781cfb562cb196cd5133383d45027749b8a072",
+ "sig": "F1ZcT+QKoYHOzsSQznpGuNtJ6xlXZmR2kXBj6hY0Mk0VtcR4yQZEgOUByiCheDEFwxBZlb69+d00tNbfRFxtAQ=="
 }
